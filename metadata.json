@@ -1,0 +1,10 @@
+{
+  "name": "SmartLocker Go",
+  "description": "Aplicación inteligente de reservas, control y gestión de lockers para el campus universitario.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
